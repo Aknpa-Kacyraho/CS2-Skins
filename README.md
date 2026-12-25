@@ -1,3 +1,5 @@
+**English** | [简体中文](README.zh-CN.md)
+
 # CS2 WeaponPaints
 
 WeaponPaints is a [CounterStrikeSharp](https://github.com/roflmuffin/CounterStrikeSharp) plugin for Counter-Strike 2 that allows players to use custom weapon skins, knives, gloves, agents, music kits and pins.
